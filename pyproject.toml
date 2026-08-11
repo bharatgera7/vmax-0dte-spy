@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vmax-0dte-spy"
+version = "0.1.0"
+description = "Minimal SPY 0DTE iron-condor constellation research engine"
+requires-python = ">=3.11"
+dependencies = [
+  "polars>=1.0",
+  "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.setuptools.packages.find]
+include = ["vmax*"]

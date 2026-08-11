@@ -1,0 +1,13 @@
+{
+  "model_id": "vmax-spy-v0.1-constellation",
+  "symbol": "SPY",
+  "entry_start_et": "10:00",
+  "entry_end_et": "15:00",
+  "force_close_et": "15:45",
+  "entry_interval_minutes": 10,
+  "short_abs_delta": 0.18,
+  "wing_width": 4.0,
+  "threatened_consumption": 0.45,
+  "quantity": 1,
+  "option_multiplier": 100
+}

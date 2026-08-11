@@ -17,9 +17,14 @@
 - The baseline VMAX model permits only schedule gates, the 45% threatened-side
   cut, and the 15:45 ET flatten. Any additional entry, exit, risk, or sizing
   rule requires an explicit model version and A/B evidence.
-- Market-data decisions use the SPY modern clock: exact `:02` underlying when
-  available and same-minute ThetaData option NBBO quotes. Do not use option PIT
-  overlays for ordinary research.
+- Market-data decisions use the SPY modern clock: every exact `:02.000`
+  underlying minute is required, and option marks must be complete two-sided
+  NBBOs with positive asks from that decision minute. Do not carry option marks
+  forward or use option PIT overlays, including `:02.700`, for ordinary
+  research.
+- Enumerate sessions from the certified exchange calendar before checking cache
+  availability. A wholly absent data day must be reported as skipped, never
+  disappear from the requested replay window.
 - Compute strike deltas with in-house Black-Scholes/IV inversion. Vendor Greeks
   are diagnostics only.
 - Failed or incomplete leg construction must skip the entry. It must never

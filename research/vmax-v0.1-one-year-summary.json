@@ -1,0 +1,42 @@
+{
+  "clock": "modern_clock_fast_underlying_02",
+  "end": "2026-08-10",
+  "scheduled_sessions": 251,
+  "sessions": 247,
+  "skipped_sessions": 4,
+  "start": "2025-08-11",
+  "variants": {
+    "10m": {
+      "calmar": 9.6812,
+      "cvar5": -822.46,
+      "daily_sd": 336.9145,
+      "daily_win_rate": 0.635628,
+      "max_capital_dollars": 21711.0,
+      "max_drawdown": -1744.0,
+      "natural_fill_total_pnl": -14602.0,
+      "sharpe": 3.1569,
+      "sortino": 4.7277,
+      "threatened_side_cuts": 7685,
+      "total_pnl": 16549.0,
+      "trade_win_rate": 0.589868,
+      "trades": 7600,
+      "worst_day": -1153.5
+    },
+    "5m": {
+      "calmar": 10.0345,
+      "cvar5": -1628.5,
+      "daily_sd": 666.9456,
+      "daily_win_rate": 0.62753,
+      "max_capital_dollars": 42830.0,
+      "max_drawdown": -3405.0,
+      "natural_fill_total_pnl": -27688.0,
+      "sharpe": 3.2272,
+      "sortino": 4.8362,
+      "threatened_side_cuts": 15138,
+      "total_pnl": 33489.5,
+      "trade_win_rate": 0.593635,
+      "trades": 14957,
+      "worst_day": -2352.0
+    }
+  }
+}
