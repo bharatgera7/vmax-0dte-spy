@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Runtime and research artifacts stay local.
+logs_vmax_theta/
+outputs/
+controller_state/
+*.log
+
+# Credentials and local environment.
+.env
+*.env
+creds.txt
+
